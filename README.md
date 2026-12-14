@@ -4,8 +4,23 @@ A LINE bot + LIFF app for navigating Ramkhamhaeng University — find buildings,
 walking directions, check crowdsourced parking conditions, remember where you parked, and look up
 exam dates for the courses you saved.
 
-> **Status**: in development for RU Innovation 2026 (demo Sept 1, 2026).
+> **Status**: MVP (v0.1.0), originally built for the RU Innovation 2026 demo (Sept 1, 2026).
 > See [System status](#system-status) at the bottom for what is done and what is not.
+
+## Why this project matters
+
+RAM-ROO-THANG helps Ramkhamhaeng University students find their way around campus
+from inside LINE. It offers Thai voice-guided walking navigation across 91 mapped
+places, crowdsourced parking conditions for 8 zones, and exam date lookup for
+2,865 courses. It runs on Cloudflare Workers, D1 and LIFF, and was built for
+RU Innovation 2026.
+
+**Maintainer:** Watcharapol Charoensuk (@Watcharapol-Frong), primary maintainer.
+
+## License
+
+Source code is released under the MIT License. Files in `data/` come from their
+respective sources and are not covered by this license.
 
 ## Read these before you start
 
